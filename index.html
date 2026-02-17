@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ironhill-style Hero (Free stack)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <section class="hero" id="hero">
+    <div class="hero-img" aria-hidden="true">
+      <img src="korova.jpeg" alt="" />
+    </div>
+
+    <div class="hero-header">
+      <h1>TOOMAG</h1>
+      <p>СИЛА ЗДОРОВЬЯ ДЛЯ ВАШЕГО СТАДА</p>
+    </div>
+
+    <canvas class="hero-canvas"></canvas>
+    <div class="hero-content">
+      <h2 class="reveal-words">
+        Современные биодобавки для крупного рогатого скота, которые повышают продуктивность, укрепляют иммунитет и улучшают качество молока и мяса.
+      </h2>
+    </div>
+
+    
+  </section>
+
+  <section class="usage" id="usage">
+  <div class="usage__wrap">
+    <div class="usage__left">
+      <h2 class="usage__title">Как использовать</h2>
+      <p class="usage__subtitle">
+        Простая схема применения — чтобы эффект был стабильным и безопасным.
+      </p>
+
+      <div class="usage__cards">
+        <article class="u-card from-left" style="--d: 0ms; --x: -10px">
+          <h3>Дозировка</h3>
+          <p>Добавьте 50 г добавки на голову в сутки в утреннее кормление.</p>
+        </article>
+
+        <article class="u-card from-right" style="--d: 120ms; --x: 18px">
+          <h3>Смешивание</h3>
+          <p>Тщательно перемешайте с кормом или силосом для лучшего усвоения.</p>
+        </article>
+
+        <article class="u-card from-left" style="--d: 240ms; --x: 8px">
+          <h3>Курс приема</h3>
+          <p>Рекомендуем курс 30 дней с повторением каждые 3 месяца.</p>
+        </article>
+
+        <article class="u-card from-right" style="--d: 360ms; --x: -16px">
+          <h3>Рекомендации</h3>
+          <p>Нужна схема? Напишите в WhatsApp — подберём продукт и курс.</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="usage__right" aria-hidden="true">
+      <!-- замени на своё изображение коровы -->
+      <img class="usage__cow" src="korova.png" alt="" />
+    </div>
+  </div>
+</section>
+
+<section class="cats" id="products">
+  <div class="cats__wrap">
+    <h2 class="cats__title">Наши продукты</h2>
+
+    <div class="cats__grid" id="catsGrid"></div>
+  </div>
+
+  <!-- Modal -->
+  <div class="cmodal" id="cmodal" aria-hidden="true">
+    <div class="cmodal__backdrop" data-close="true"></div>
+
+    <div class="cmodal__dialog" role="dialog" aria-modal="true" aria-labelledby="cmodalTitle">
+      <button class="cmodal__close" type="button" data-close="true" aria-label="Закрыть">✕</button>
+
+      <div class="cmodal__content">
+        <div class="cmodal__media">
+          <img id="cmodalImg" src="" alt="" />
+        </div>
+
+        <div class="cmodal__text">
+          <h3 class="cmodal__title" id="cmodalTitle"></h3>
+          <p class="cmodal__sub" id="cmodalSub"></p>
+
+          <div class="cmodal__block">
+            <h4>Описание</h4>
+            <p id="cmodalDesc"></p>
+          </div>
+
+          <div class="cmodal__cols">
+            <div class="cmodal__block">
+              <h4>Преимущества</h4>
+              <ul id="cmodalList"></ul>
+            </div>
+
+            <div class="cmodal__block">
+              <h4>Применение</h4>
+              <p id="cmodalHow"></p>
+            </div>
+          </div>
+
+          <div class="cmodal__actions">
+            <a class="btn btn--ghost" href="#contacts">Консультация</a>
+            <button class="btn btn--primary" type="button" data-close="true">Закрыть</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="aboutt">
+  <div class="about__wrap">
+
+    <div class="about__left">
+      <h2 class="about__title">
+        Агро-Премиум: <br>
+        Наука для Фермы
+      </h2>
+
+      <p class="about__text">
+        Мы объединяем передовые биотехнологии и глубокое понимание физиологии
+        животных. Наша миссия — увеличить рентабельность вашего хозяйства
+        через здоровье поголовья и стабильную продуктивность.
+      </p>
+
+      <div class="about__stats">
+        <div class="stat">
+          <div class="stat__num">10+</div>
+          <div class="stat__label">Лет опыта</div>
+        </div>
+
+        <div class="stat">
+          <div class="stat__num">500+</div>
+          <div class="stat__label">Довольных ферм</div>
+        </div>
+
+        <div class="stat">
+          <div class="stat__num">20%</div>
+          <div class="stat__label">Рост надоев</div>
+        </div>
+
+        <div class="stat">
+          <div class="stat__num">24/7</div>
+          <div class="stat__label">Поддержка</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about__right">
+      <div class="about__card">
+        <h3>Лабораторный контроль</h3>
+        <p>Каждая партия проходит многоуровневую проверку качества и соответствует ветеринарным стандартам.</p>
+      </div>
+
+      <div class="about__card">
+        <h3>Натуральные компоненты</h3>
+        <p>Без антибиотиков и ГМО. Только безопасные ингредиенты для здоровья животных.</p>
+      </div>
+
+      <div class="about__card">
+        <h3>Собственное производство</h3>
+        <p>Полный цикл — от разработки формулы до фасовки и логистики.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+  <section class="contact-section">
+  <div class="contact-wrap">
+
+    <!-- Left -->
+    <div class="contact-left">
+      <h2 class="contact-brand">TOOMAG</h2>
+
+      <p class="contact-description">
+        Профессиональные решения в агросфере.
+        Консультации, сопровождение и современные технологии
+        для развития вашего хозяйства.
+      </p>
+
+      <div class="contact-info">
+
+        <!-- Phone -->
+        <div class="info-item">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M22 16.92V21a2 2 0 0 1-2.18 2 
+              19.86 19.86 0 0 1-8.63-3.07 
+              19.5 19.5 0 0 1-6-6 
+              A19.86 19.86 0 0 1 2.08 4.18 
+              2 2 0 0 1 4.06 2h4.09a2 2 0 0 1 2 1.72 
+              12.84 12.84 0 0 0 .7 2.81 
+              2 2 0 0 1-.45 2.11L9 10a16 16 0 0 0 6 6 
+              l1.36-1.36a2 2 0 0 1 2.11-.45 
+              12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+              stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span>+7 (776) 746 4242</span>
+        </div>
+
+        <!-- Email -->
+        <div class="info-item">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M4 4l8 8 8-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span>bass.bai@bk.ru</span>
+        </div>
+
+        <!-- Location -->
+        <div class="info-item">
+          <div class="info-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"
+              stroke="currentColor" stroke-width="1.8"/>
+              <circle cx="12" cy="11" r="2.5"
+              stroke="currentColor" stroke-width="1.8"/>
+            </svg>
+          </div>
+          <span>Астана, шоссе Коргалжын 2, Офис №8</span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Right -->
+    <div class="contact-card">
+      <h3>Заказать услугу</h3>
+      <p>
+        Свяжитесь с нами для получения консультации
+        и обсуждения деталей вашего проекта.
+      </p>
+
+      <a 
+        href="https://wa.me/77767464242" 
+        target="_blank"
+        class="contact-btn"
+      >
+        Связаться в WhatsApp
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- GSAP (free) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+  <!-- Your code (ES modules) -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>
